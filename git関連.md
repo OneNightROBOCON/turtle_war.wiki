@@ -25,15 +25,15 @@ OneNightROBOCONのリポジトリが更新されたので、自分のforkした�
 同じファイルをいじっていた場合は競合するので、手動でマージする必要があります。
 どうしてもうまくいかないときは、forkし直して自分の作ったファイルをコピーするのもありです。
 
---- Fortしたリモート先の更新をローカルに反映 ---
-1.　リモートリポジトリにOneNightROBOCON/turtle_warを追加
-2.　OneNightROBOCON/turtle_war から最新版をfetch(ダウンロードしてくること)
-3.　ローカルの最新版にfetchしたOneNightROBOCON/turtle_warの最新版をmerge(統合)
-※upstreamは何でもOK
+### Fortしたリモート先の更新をローカルに反映
+1.　リモートリポジトリにOneNightROBOCON/turtle_warを追加 <br>
+2.　OneNightROBOCON/turtle_war から最新版をfetch(ダウンロードしてくること)<br>
+3.　ローカルの最新版にfetchしたOneNightROBOCON/turtle_warの最新版をmerge(統合)<br>
+※upstreamは何でもOK<br>
 　↓
-git remote add upstream git://github.com/OneNightROBOCON/turtle_war
-git fetch upstream
-git merge upstream/master
+git remote add upstream git://github.com/OneNightROBOCON/turtle_war<br>
+git fetch upstream<br>
+git merge upstream/master<br>
 
-参考ここ↓の説明がシンプルでわかりやすいです。
+参考ここ↓の説明がシンプルでわかりやすいです。<br>
 http://qiita.com/xtetsuji/items/555a1ef19ed21ee42873
